@@ -26,6 +26,8 @@ FASTQ:
   short: Text file format for sequence reads with per-base quality scores
 FENSAP:
   short: As in Ansys FENSAP-ICE, in-flight icing simulation software
+FileZilla:
+  short: Graphical file transfer client for FTP and SFTP
 Fortran:
   short: Programming language used for scientific computing
 FreeIPA:
